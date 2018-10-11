@@ -1,5 +1,33 @@
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Name| Type|
+| ------------- |:-------------:|
+|.CFUserTextEncoding|file
+|.DS_Store|file
+|.Trash|file
+|.android|directory
+|.anyconnect|file
+|.backupignore|file
+|.bash_history|file
+|.bash_profile|file
+|.bash_profile.pysave|file
+|.bash_sessions|directory
+|.cisco|directory
+|.cups|directory
+|.gitconfig|file
+|.gitignore_global|file
+|.homebridge|directory
+|.ipython|directory
+|.jupyter|directory
+|.matplotlib|directory
+|.mysql_history|file
+|.node_repl_history|file
+|.npm|directory
+|.oracle_jre_usage|directory
+|.profile|file
+|.psql_history|file
+|.pyenv|directory
+|.pylint.d|directory
+|.python_history|file
+|.sh_history|file
+|.ssh|directory
+|.viminfo|file
+|.vscode|directory
